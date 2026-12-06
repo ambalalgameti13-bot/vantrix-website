@@ -1753,6 +1753,201 @@
       .wa-float-btn { padding: 14px; border-radius: 50%; bottom: 20px; right: 20px; }
       .wa-icon-circle { width: auto; height: auto; background: none; font-size: 24px; }
     }
+
+    /* ═══ CAREERS PAGE ═══ */
+    .scam-notice {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      background: linear-gradient(135deg, rgba(7,21,38,.97), rgba(16,42,76,.97));
+      color: var(--white);
+      padding: 20px 26px;
+      border-radius: var(--r-md);
+      border: 1px solid rgba(201,168,76,.35);
+      margin-bottom: 52px;
+      box-shadow: var(--shadow-sm);
+    }
+    .scam-notice i {
+      font-size: 26px;
+      color: var(--gold-light);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .scam-notice strong {
+      color: var(--gold-light);
+      display: block;
+      font-family: 'Outfit', sans-serif;
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+    .scam-notice p {
+      font-size: .9rem;
+      color: rgba(255,255,255,.82);
+      line-height: 1.6;
+      margin: 0;
+    }
+    .careers-filter {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+    .career-tab {
+      padding: 10px 22px;
+      border-radius: var(--r-pill);
+      border: 1px solid rgba(7,21,38,.12);
+      background: var(--white);
+      color: var(--navy);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 600;
+      font-size: .9rem;
+      cursor: pointer;
+      transition: all .25s ease;
+    }
+    .career-tab:hover {
+      border-color: var(--purple);
+      color: var(--purple);
+    }
+    .career-tab.active {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+      box-shadow: 0 8px 20px rgba(7,21,38,.14);
+    }
+    .jobs-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      margin-bottom: 72px;
+    }
+    .job-card {
+      background: var(--white);
+      border-radius: var(--r-lg);
+      padding: 30px 32px;
+      border: 1px solid rgba(7,21,38,.07);
+      box-shadow: var(--shadow-sm);
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+    .job-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(90,82,197,.28);
+    }
+    .job-card.featured-job {
+      border: 1.5px solid rgba(201,168,76,.65);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FBF9F2 100%);
+      box-shadow: 0 14px 36px rgba(7,21,38,.08);
+    }
+    .job-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 18px;
+    }
+    .job-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: .75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .6px;
+      padding: 4px 12px;
+      border-radius: var(--r-pill);
+      background: rgba(201,168,76,.18);
+      color: #8A6914;
+      margin-bottom: 10px;
+    }
+    .job-title {
+      font-size: 1.38rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .job-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .job-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: .82rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: var(--r-pill);
+      background: var(--off-white);
+      color: var(--navy-mid);
+      border: 1px solid rgba(7,21,38,.06);
+    }
+    .job-pill.highlight {
+      background: rgba(90,82,197,.1);
+      color: var(--purple);
+      border-color: rgba(90,82,197,.2);
+    }
+    .job-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .job-summary {
+      margin-top: 16px;
+      color: var(--text-body);
+      font-size: .96rem;
+      line-height: 1.68;
+    }
+    .job-details {
+      display: none;
+      margin-top: 22px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(7,21,38,.08);
+    }
+    .job-details.open {
+      display: block;
+    }
+    .job-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .job-col h5 {
+      font-size: .96rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .job-col ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .job-col li {
+      position: relative;
+      padding-left: 20px;
+      font-size: .9rem;
+      color: var(--text-body);
+      line-height: 1.58;
+    }
+    .job-col li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--purple);
+      font-weight: 700;
+    }
+    @media (max-width: 768px) {
+      .job-card { padding: 22px 20px; }
+      .job-cols { grid-template-columns: 1fr; gap: 18px; }
+    }
   </style>
 </head>
 <body class="no-js">
@@ -1806,7 +2001,7 @@
           <li class="nav-item"><a href="#" data-page="services" class="nav-link">Services</a></li>
           <li class="nav-item"><a href="#" data-page="ai"       class="nav-link">AI Solutions</a></li>
           <li class="nav-item"><a href="#" data-page="blog"     class="nav-link">Insights</a></li>
-          <li class="nav-item"><a href="careers.html"           class="nav-link">Careers</a></li>
+          <li class="nav-item"><a href="#" data-page="careers"  class="nav-link">Careers</a></li>
           <li class="nav-item"><a href="#" data-page="contact"  class="nav-link">Contact</a></li>
         </ul>
 
@@ -1827,7 +2022,7 @@
       <a href="#" data-page="services" class="mob-link">Services</a>
       <a href="#" data-page="ai"       class="mob-link">AI Solutions</a>
       <a href="#" data-page="blog"     class="mob-link">Insights</a>
-      <a href="careers.html"           class="mob-link">Careers</a>
+      <a href="#" data-page="careers"  class="mob-link">Careers</a>
       <a href="#" data-page="contact"  class="mob-link">Contact</a>
       <a href="#" data-page="contact"  class="btn btn-gold mob-cta" style="display:inline-flex;margin-top:14px;">Book a Call</a>
     </div>
@@ -2245,7 +2440,7 @@
               <li><a href="#" data-page="services">Services</a></li>
               <li><a href="#" data-page="ai">AI Solutions</a></li>
               <li><a href="#" data-page="blog">Insights</a></li>
-              <li><a href="careers.html">Careers</a></li>
+              <li><a href="#" data-page="careers">Careers</a></li>
               <li><a href="#" data-page="contact">Contact</a></li>
             </ul>
           </div>
@@ -3415,6 +3610,440 @@
 
 
   <!-- ═══════════════════════════════
+       PAGE: CAREERS
+  ═══════════════════════════════ -->
+  <div id="page-careers" class="page">
+    <div class="page-hero">
+      <div class="container">
+        <span class="tag light"><i class="ph ph-briefcase"></i> Careers &amp; Global Partnerships</span>
+        <h1>Build Your Career<br>With Vantrix Global</h1>
+        <p>Join a high-ownership team connecting startups and enterprises across the US, UAE, UK, and Europe with Udaipur's 24/7 execution engine.</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:26px;">
+          <a href="#open-positions" id="heroSeeOpenings" class="btn btn-gold">
+            See Current Openings <i class="ph ph-arrow-down"></i>
+          </a>
+          <a href="#career-apply" id="heroQuickApply" class="btn btn-outline-light">
+            Submit Application <i class="ph ph-paper-plane-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="page-wave">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,30 C360,60 720,0 1080,30 C1260,45 1380,20 1440,30 L1440,60 L0,60 Z" fill="#F4F6FB"/>
+      </svg>
+    </div>
+
+    <section class="section" style="background:var(--off-white);">
+      <div class="container">
+        <!-- Official Hiring Notice -->
+        <div class="scam-notice reveal">
+          <i class="ph ph-shield-check"></i>
+          <div>
+            <strong>Official Recruitment &amp; Zero-Fee Notice</strong>
+            <p>Vantrix Global is an equal-opportunity employer. All official recruitment correspondence is sent exclusively from <b>@vantrixglobal.com</b> (<a href="mailto:info@vantrixglobal.com" style="color:var(--gold-light);text-decoration:underline;">info@vantrixglobal.com</a> / <a href="mailto:Amba@vantrixglobal.com" style="color:var(--gold-light);text-decoration:underline;">Amba@vantrixglobal.com</a>). We never charge any fee, security deposit, or onboarding charge at any stage of hiring or partnership.</p>
+          </div>
+        </div>
+
+        <!-- Culture & Core Traits (Arcgate-inspired structure in Vantrix UI) -->
+        <div class="sec-head center reveal">
+          <span class="tag"><i class="ph ph-sparkle"></i> Our Work Culture</span>
+          <h2>Who Thrives at Vantrix Global</h2>
+          <p class="lead">Whether you represent us in local client markets abroad or drive overnight delivery pods in Udaipur, six core traits define our people.</p>
+        </div>
+
+        <div class="why-grid" style="margin-bottom:76px;">
+          <div class="why-card reveal delay-1">
+            <div class="why-icon"><i class="ph ph-rocket-launch"></i></div>
+            <h4>Ambitious</h4>
+            <p>Hungry to build measurable growth — closing enterprise back-office deals locally or raising accuracy benchmarks on the operations floor.</p>
+          </div>
+          <div class="why-card reveal delay-2">
+            <div class="why-icon"><i class="ph ph-compass"></i></div>
+            <h4>Self-Motivated</h4>
+            <p>Proactive problem-solvers who walk into opportunities with confidence and take ownership without waiting to be micro-managed.</p>
+          </div>
+          <div class="why-card reveal delay-3">
+            <div class="why-icon"><i class="ph ph-book-open"></i></div>
+            <h4>Avid Learner</h4>
+            <p>Freshers and graduates from any discipline eager to master client workflows, SaaS/ERP tools, healthcare RCM, and AI-enabled operations.</p>
+          </div>
+          <div class="why-card reveal delay-1">
+            <div class="why-icon"><i class="ph ph-users-three"></i></div>
+            <h4>Team-Worker</h4>
+            <p>Seamless bridge between local market partners abroad and our Udaipur execution pods — turning client SOPs into smooth daily delivery.</p>
+          </div>
+          <div class="why-card reveal delay-2">
+            <div class="why-icon"><i class="ph ph-medal"></i></div>
+            <h4>Dedicated</h4>
+            <p>Committed to on-time SLAs, clean audit trails, Zero-Download VDI security standards, and long-term client retention.</p>
+          </div>
+          <div class="why-card reveal delay-3">
+            <div class="why-icon"><i class="ph ph-chart-line-up"></i></div>
+            <h4>Disciplined &amp; Transparent</h4>
+            <p>Merit-driven rewards where clear reporting, honest communication, and consistent execution translate directly into career and earnings growth.</p>
+          </div>
+        </div>
+
+        <!-- Current Job Openings -->
+        <div id="open-positions" class="sec-head center reveal">
+          <span class="tag"><i class="ph ph-suitcase-simple"></i> Open Positions</span>
+          <h2>Current Job Openings</h2>
+          <p class="lead">Freshers and any graduate welcome where listed. Click a role to inspect full responsibilities or apply directly below.</p>
+        </div>
+
+        <div class="careers-filter reveal" role="tablist" aria-label="Filter open positions">
+          <button type="button" class="career-tab active" data-filter="all">All Roles (4)</button>
+          <button type="button" class="career-tab" data-filter="partnerships">Global Sales Partners</button>
+          <button type="button" class="career-tab" data-filter="operations">Operations &amp; Logistics</button>
+          <button type="button" class="career-tab" data-filter="finance">Finance &amp; Accounting</button>
+        </div>
+
+        <div class="jobs-list" id="jobsList">
+          <!-- Featured Role 1: Local Business Development & Client Acquisition Partner -->
+          <div class="job-card featured-job reveal" data-category="partnerships">
+            <div class="job-head">
+              <div>
+                <span class="job-kicker"><i class="ph ph-star"></i> Priority Global Opening</span>
+                <h3 class="job-title">Local Business Development &amp; Client Acquisition Partner</h3>
+                <div class="job-tags">
+                  <span class="job-pill"><i class="ph ph-map-pin"></i> USA, UAE (Dubai), UK, Europe &amp; Metro Cities</span>
+                  <span class="job-pill highlight"><i class="ph ph-percent"></i> 15% Recurring Commission (12 Months)</span>
+                  <span class="job-pill"><i class="ph ph-graduation-cap"></i> Freshers Can Apply &middot; Any Graduate Welcome</span>
+                  <span class="job-pill"><i class="ph ph-handshake"></i> In-Person / Local Field Partner</span>
+                </div>
+              </div>
+              <div class="job-actions">
+                <button type="button" class="btn btn-outline-dark toggle-job-btn" style="padding:10px 18px;font-size:.88rem;" aria-expanded="true">
+                  Hide Details <i class="ph ph-caret-up"></i>
+                </button>
+                <button type="button" class="btn btn-purple apply-role-btn" data-role="Local Business Development &amp; Client Acquisition Partner" style="padding:10px 20px;font-size:.88rem;">
+                  Apply Now <i class="ph ph-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+            <p class="job-summary">
+              Represent Vantrix Global right in your own city or startup hub. Receive qualified local leads from our team and find prospects nearby, conduct confident in-person walk-in meetings with founders and operations leaders, close dedicated 24/7 back-office deals, earn <b>15% commission per confirmed, paid deal for 12 months</b>, and help bridge client workflows to our India delivery team.
+            </p>
+            <div class="job-details open">
+              <div class="job-cols">
+                <div class="job-col">
+                  <h5><i class="ph ph-briefcase" style="color:var(--purple);"></i> Key Responsibilities</h5>
+                  <ul>
+                    <li>Work on targeted local business leads provided by Vantrix Global and identify nearby startups, SMBs, clinics, logistics firms, and accounting practices in your city.</li>
+                    <li>Conduct direct in-person walk-ins, local discovery visits, and follow-up meetings on behalf of Vantrix Global to pitch overnight back-office, data, healthcare RCM, and AI-enabled support pods.</li>
+                    <li>Coordinate discovery calls with our India solutions team and convert prospects into confirmed, paid client contracts.</li>
+                    <li><strong>Post-Deal Operations &amp; India Team Training:</strong> Once a deal is confirmed, understand the client's back-office operations, daily workflows, tools, and SOP requirements on-site or with their team, and help brief &amp; train Vantrix Global's India delivery team during onboarding so operations launch accurately.</li>
+                  </ul>
+                </div>
+                <div class="job-col">
+                  <h5><i class="ph ph-check-circle" style="color:var(--gold);"></i> Eligibility &amp; Partner Benefits</h5>
+                  <ul>
+                    <li><strong>Freshers Can Apply:</strong> Open to any graduate (B.A., B.Com, B.Sc, BBA, BCA, B.Tech, MBA, or equivalent) with strong spoken confidence and willingness to meet local businesses in person.</li>
+                    <li><strong>15% Recurring Commission:</strong> Earn 15% of every confirmed, paid client invoice for a full 12 months from client activation (percentage-based commission paid upon client payment settlement; no cap on number of deals).</li>
+                    <li><strong>Zero Registration Cost:</strong> Full company pitch decks, NDA templates, case studies, and India leadership support provided free of cost.</li>
+                    <li>Local autonomy over your schedule — ideal for ambitious graduates, freelancers, and local relationship builders in the US, UAE, UK, Canada, Australia, and Europe.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Role 2: Operations Analyst - Healthcare RCM & Data QA -->
+          <div class="job-card reveal" data-category="operations">
+            <div class="job-head">
+              <div>
+                <h3 class="job-title">Operations Analyst — Healthcare RCM &amp; Data QA</h3>
+                <div class="job-tags">
+                  <span class="job-pill"><i class="ph ph-map-pin"></i> Udaipur, Rajasthan (On-Site)</span>
+                  <span class="job-pill"><i class="ph ph-clock"></i> Full-Time &middot; US Night / Rotational Shift</span>
+                  <span class="job-pill"><i class="ph ph-graduation-cap"></i> Freshers &amp; Any Graduate Welcome</span>
+                </div>
+              </div>
+              <div class="job-actions">
+                <button type="button" class="btn btn-outline-dark toggle-job-btn" style="padding:10px 18px;font-size:.88rem;" aria-expanded="false">
+                  View Details <i class="ph ph-caret-down"></i>
+                </button>
+                <button type="button" class="btn btn-purple apply-role-btn" data-role="Operations Analyst — Healthcare RCM &amp; Data QA" style="padding:10px 20px;font-size:.88rem;">
+                  Apply Now <i class="ph ph-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+            <p class="job-summary">
+              Execute high-accuracy insurance eligibility verification, claim scrubbing, document indexing, and QA workflows overnight inside Zero-Download VDI client environments for US healthcare &amp; enterprise clients.
+            </p>
+            <div class="job-details">
+              <div class="job-cols">
+                <div class="job-col">
+                  <h5><i class="ph ph-briefcase" style="color:var(--purple);"></i> Responsibilities</h5>
+                  <ul>
+                    <li>Perform patient demographic checks, insurance eligibility verification, and clean claim preparation before US morning clinic hours.</li>
+                    <li>Maintain strict HIPAA and Zero-Download VDI compliance rules across every client portal.</li>
+                    <li>Complete daily KPI logs and exception reports for team leads with &gt;99% accuracy targets.</li>
+                  </ul>
+                </div>
+                <div class="job-col">
+                  <h5><i class="ph ph-check-circle" style="color:var(--gold);"></i> Requirements</h5>
+                  <ul>
+                    <li>Any Graduate (Life Sciences, B.Pharm, B.Com, BBA, B.Sc, or Arts); freshers with strong attention to detail are encouraged to apply.</li>
+                    <li>Good written English comprehension and spreadsheet/computer proficiency.</li>
+                    <li>Willingness to work on-site in Udaipur during US-aligned overnight shifts.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Role 3: Freight Audit & Logistics Operations Specialist -->
+          <div class="job-card reveal" data-category="operations">
+            <div class="job-head">
+              <div>
+                <h3 class="job-title">Freight Audit &amp; Logistics Operations Specialist</h3>
+                <div class="job-tags">
+                  <span class="job-pill"><i class="ph ph-map-pin"></i> Udaipur, Rajasthan (On-Site)</span>
+                  <span class="job-pill"><i class="ph ph-clock"></i> Full-Time &middot; US/UK Overlap Shift</span>
+                  <span class="job-pill"><i class="ph ph-graduation-cap"></i> Freshers &amp; Graduates Welcome</span>
+                </div>
+              </div>
+              <div class="job-actions">
+                <button type="button" class="btn btn-outline-dark toggle-job-btn" style="padding:10px 18px;font-size:.88rem;" aria-expanded="false">
+                  View Details <i class="ph ph-caret-down"></i>
+                </button>
+                <button type="button" class="btn btn-purple apply-role-btn" data-role="Freight Audit &amp; Logistics Operations Specialist" style="padding:10px 20px;font-size:.88rem;">
+                  Apply Now <i class="ph ph-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+            <p class="job-summary">
+              Support North American &amp; European 3PL brokers with carrier packet verification, BOL/POD reconciliation, detention/accessorial invoice auditing, and real-time TMS updates.
+            </p>
+            <div class="job-details">
+              <div class="job-cols">
+                <div class="job-col">
+                  <h5><i class="ph ph-briefcase" style="color:var(--purple);"></i> Responsibilities</h5>
+                  <ul>
+                    <li>Audit freight bills against rate confirmations, BOLs, and POD documents to catch billing discrepancies.</li>
+                    <li>Update dispatch statuses, track exceptions, and communicate via email/ticket queues inside client TMS platforms.</li>
+                    <li>Prepare clean overnight handoff summaries before client teams start their workday.</li>
+                  </ul>
+                </div>
+                <div class="job-col">
+                  <h5><i class="ph ph-check-circle" style="color:var(--gold);"></i> Requirements</h5>
+                  <ul>
+                    <li>Any Graduate; prior BPO, supply chain, or TMS exposure is a plus, and structured training is provided for freshers.</li>
+                    <li>Strong analytical eye for numbers, documents, and written communication.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Role 4: Finance, AP/AR & Bookkeeping Associate -->
+          <div class="job-card reveal" data-category="finance">
+            <div class="job-head">
+              <div>
+                <h3 class="job-title">Finance, AP/AR &amp; Bookkeeping Associate</h3>
+                <div class="job-tags">
+                  <span class="job-pill"><i class="ph ph-map-pin"></i> Udaipur, Rajasthan (On-Site)</span>
+                  <span class="job-pill"><i class="ph ph-clock"></i> Full-Time &middot; Rotational Shift</span>
+                  <span class="job-pill"><i class="ph ph-graduation-cap"></i> B.Com / M.Com / MBA / Commerce Graduates</span>
+                </div>
+              </div>
+              <div class="job-actions">
+                <button type="button" class="btn btn-outline-dark toggle-job-btn" style="padding:10px 18px;font-size:.88rem;" aria-expanded="false">
+                  View Details <i class="ph ph-caret-down"></i>
+                </button>
+                <button type="button" class="btn btn-purple apply-role-btn" data-role="Finance, AP/AR &amp; Bookkeeping Associate" style="padding:10px 20px;font-size:.88rem;">
+                  Apply Now <i class="ph ph-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+            <p class="job-summary">
+              Manage AP/AR invoice processing, 3-way PO matching, bank reconciliations, and month-end close schedules for US and global SaaS, logistics, and service businesses.
+            </p>
+            <div class="job-details">
+              <div class="job-cols">
+                <div class="job-col">
+                  <h5><i class="ph ph-briefcase" style="color:var(--purple);"></i> Responsibilities</h5>
+                  <ul>
+                    <li>Process vendor bills, verify PO approvals, code expenses cleanly, and prepare weekly payment batches.</li>
+                    <li>Reconcile bank feeds, credit card statements, and accounts receivable aging reports inside QuickBooks, Xero, or NetSuite.</li>
+                  </ul>
+                </div>
+                <div class="job-col">
+                  <h5><i class="ph ph-check-circle" style="color:var(--gold);"></i> Requirements</h5>
+                  <ul>
+                    <li>B.Com, M.Com, MBA (Finance), or equivalent accounting background; bright freshers welcome alongside 1-3 year experienced candidates.</li>
+                    <li>Solid accounting fundamentals and Excel/Google Sheets fluency.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Application Section -->
+        <div id="career-apply" class="contact-wrap">
+          <div class="contact-info-panel reveal-left">
+            <h3>Apply to Vantrix Global</h3>
+            <p>Submit your details directly to our recruitment &amp; partnerships desk. Applications go straight to <b>info@vantrixglobal.com</b> and are reviewed within 48 business hours.</p>
+            <div class="contact-detail-list">
+              <div class="contact-detail">
+                <div class="contact-detail-icon"><i class="ph ph-envelope-simple"></i></div>
+                <div class="contact-detail-content">
+                  <label>Careers &amp; Partner Desk</label>
+                  <p><a href="mailto:info@vantrixglobal.com">info@vantrixglobal.com</a></p>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon"><i class="ph ph-user-circle"></i></div>
+                <div class="contact-detail-content">
+                  <label>Managing Director Escalations</label>
+                  <p><a href="mailto:Amba@vantrixglobal.com">Amba@vantrixglobal.com</a></p>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon"><i class="ph ph-whatsapp-logo"></i></div>
+                <div class="contact-detail-content">
+                  <label>Quick WhatsApp Connect</label>
+                  <p><a href="https://wa.me/919462472131?text=Hello%20Vantrix%20Global%2C%20I%20would%20like%20to%20apply%20for%20an%20open%20role." target="_blank" rel="noopener noreferrer">+91 94624 72131</a></p>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon"><i class="ph ph-map-pin"></i></div>
+                <div class="contact-detail-content">
+                  <label>Delivery HQ &amp; Global Reach</label>
+                  <p>Udaipur, Rajasthan 313001 (HQ)<br>Local Partners: USA, UAE, UK &amp; Europe</p>
+                </div>
+              </div>
+            </div>
+            <div style="margin-top:24px;padding:18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);">
+              <strong style="color:var(--gold-light);display:block;margin-bottom:6px;font-size:.92rem;">Freshers &amp; Any Graduate Welcome</strong>
+              <p style="font-size:.84rem;color:rgba(255,255,255,.78);line-height:1.6;margin:0;">If you don't have a formal resume URL yet, paste a link to your LinkedIn profile or briefly describe your education and city in the note below.</p>
+            </div>
+          </div>
+
+          <div class="contact-form-panel reveal-right">
+            <h3>Submit Your Application</h3>
+            <p class="lead">Select the position you are applying for and tell us where you are based.</p>
+            <form id="careerForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="cr-name">Full Name *</label>
+                  <input type="text" id="cr-name" class="form-control" placeholder="Your Full Name">
+                  <span class="form-error">Please enter your full name.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cr-email">Email Address *</label>
+                  <input type="email" id="cr-email" class="form-control" placeholder="you@email.com">
+                  <span class="form-error">Please enter a valid email address.</span>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="cr-phone">Phone / WhatsApp *</label>
+                  <input type="tel" id="cr-phone" class="form-control" placeholder="+1 / +971 / +91 ...">
+                  <span class="form-error">Please enter a phone or WhatsApp number.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cr-location">Current City &amp; Country *</label>
+                  <input type="text" id="cr-location" class="form-control" placeholder="e.g., Austin, TX / Dubai, UAE / Udaipur">
+                  <span class="form-error">Please enter your city and country.</span>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="cr-role">Position Applying For *</label>
+                  <select id="cr-role" class="form-control">
+                    <option value="" disabled selected>Select an open role</option>
+                    <option>Local Business Development &amp; Client Acquisition Partner</option>
+                    <option>Operations Analyst — Healthcare RCM &amp; Data QA</option>
+                    <option>Freight Audit &amp; Logistics Operations Specialist</option>
+                    <option>Finance, AP/AR &amp; Bookkeeping Associate</option>
+                  </select>
+                  <span class="form-error">Please select a role.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cr-exp">Education / Experience Level *</label>
+                  <select id="cr-exp" class="form-control">
+                    <option value="" disabled selected>Select level</option>
+                    <option>Fresher (Any Graduate)</option>
+                    <option>0–2 Years Experience (Graduate / PG)</option>
+                    <option>2–5 Years Experience</option>
+                    <option>5+ Years / Independent Consultant</option>
+                  </select>
+                  <span class="form-error">Please select your level.</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cr-link">LinkedIn Profile or Resume Link (Google Drive / Portfolio)</label>
+                <input type="url" id="cr-link" class="form-control" placeholder="https://www.linkedin.com/in/your-profile">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cr-msg">Why Vantrix Global &amp; Local Market Familiarity *</label>
+                <textarea id="cr-msg" class="form-control" placeholder="Share your degree/background, languages spoken, and how you can help Vantrix Global grow or execute..."></textarea>
+                <span class="form-error">Please share a short introduction (at least 15 characters).</span>
+              </div>
+              <button type="submit" id="careerSubmitBtn" class="btn btn-purple" style="width:100%;justify-content:center;padding:16px;font-size:1.05rem;">
+                Submit Application <i class="ph ph-paper-plane-right"></i>
+              </button>
+              <div class="form-success" id="careerSuccess">
+                <i class="ph ph-check-circle" style="font-size:22px;color:#1A7A4A;"></i>
+                Application submitted! Our hiring &amp; partnerships team at info@vantrixglobal.com will review and reply shortly.
+              </div>
+              <div id="careerError" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:rgba(220,38,38,.08);border:1px solid rgba(220,38,38,.25);color:#991B1B;font-size:.92rem;align-items:center;gap:10px;">
+                <i class="ph ph-warning-circle" style="font-size:20px;flex-shrink:0;"></i>
+                <span>Could not send automatically. Please email your CV/profile directly to <a href="mailto:info@vantrixglobal.com" style="color:#991B1B;font-weight:600;">info@vantrixglobal.com</a> or message us on WhatsApp.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="logo.png" alt="Vantrix Global Logo" class="brand-logo"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="footer-logo-text" style="display:none;">VantrixGlobal</span>
+            <p>Intelligent BPO &amp; IT outsourcing for the modern enterprise.</p>
+            <div class="social-row">
+              <a href="https://www.linkedin.com/company/vantrix-global/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Vantrix Global LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+              <a href="mailto:Amba@vantrixglobal.com" class="social-btn" aria-label="Email Vantrix Global"><i class="ph ph-envelope-simple"></i></a>
+              <a href="https://wa.me/919462472131?text=Hello%20Vantrix%20Global%20Team%2C%20I%20would%20like%20to%20discuss%20outsourcing%20services." target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp Vantrix Global"><i class="ph ph-whatsapp-logo"></i></a>
+            </div>
+          </div>
+          <div class="footer-col"><h5>Quick Links</h5><ul>
+            <li><a href="#" data-page="home">Home</a></li>
+            <li><a href="#" data-page="about">About Us</a></li>
+            <li><a href="#" data-page="services">Services</a></li>
+            <li><a href="#" data-page="ai">AI Solutions</a></li>
+            <li><a href="#" data-page="blog">Insights</a></li>
+            <li><a href="#" data-page="contact">Contact</a></li>
+          </ul></div>
+          <div class="footer-col"><h5>Services</h5><ul>
+            <li><a href="#" data-page="services">Customer Support</a></li>
+            <li><a href="#" data-page="services">Technical Support</a></li>
+            <li><a href="#" data-page="services">Finance &amp; Accounting</a></li>
+            <li><a href="#" data-page="ai">AI Automation</a></li>
+          </ul></div>
+          <div class="footer-col"><h5>Legal</h5><ul>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="nda-security.html">NDA &amp; Security</a></li>
+          </ul></div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 Vantrix Global. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+  </div><!-- /page-careers -->
+
+
+  <!-- ═══════════════════════════════
        PAGE: CONTACT
   ═══════════════════════════════ -->
   <div id="page-contact" class="page">
@@ -3592,7 +4221,7 @@
             <li><a href="#" data-page="services">Services</a></li>
             <li><a href="#" data-page="ai">AI Solutions</a></li>
             <li><a href="#" data-page="blog">Insights</a></li>
-            <li><a href="careers.html">Careers</a></li>
+            <li><a href="#" data-page="careers">Careers</a></li>
           </ul></div>
           <div class="footer-col"><h5>Services</h5><ul>
             <li><a href="#" data-page="services">Customer Support</a></li>
@@ -3623,11 +4252,11 @@
     'use strict';
 
     /* ─── CONFIG ─────────────────────────────────── */
-    const PAGES = ['home', 'about', 'services', 'ai', 'blog', 'contact'];
+    const PAGES = ['home', 'about', 'services', 'ai', 'blog', 'careers', 'contact'];
     // Navbar style per page: 'dark' = white logo on dark bg, 'light' = dark logo on white bg
     const NAV_STYLE = {
       home: 'dark', about: 'dark', services: 'dark',
-      ai: 'dark', blog: 'dark', contact: 'dark'
+      ai: 'dark', blog: 'dark', careers: 'dark', contact: 'dark'
     };
 
     /* ─── STATE ──────────────────────────────────── */
@@ -3951,6 +4580,154 @@
         if (formErr) formErr.style.display = 'flex';
       });
     });
+
+    /* ─── CAREERS PAGE INTERACTIONS & APPLICATION FORM ───── */
+    (function initCareersPage() {
+      const tabs = document.querySelectorAll('.career-tab');
+      const cards = document.querySelectorAll('#jobsList .job-card');
+      tabs.forEach(function(tab) {
+        tab.addEventListener('click', function() {
+          const filter = tab.getAttribute('data-filter');
+          tabs.forEach(function(t) { t.classList.remove('active'); });
+          tab.classList.add('active');
+          cards.forEach(function(card) {
+            const cat = card.getAttribute('data-category');
+            card.style.display = (filter === 'all' || cat === filter) ? 'block' : 'none';
+          });
+        });
+      });
+
+      document.querySelectorAll('.toggle-job-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          const card = btn.closest('.job-card');
+          const details = card ? card.querySelector('.job-details') : null;
+          if (!details) return;
+          const isOpen = details.classList.toggle('open');
+          btn.setAttribute('aria-expanded', String(isOpen));
+          btn.innerHTML = isOpen
+            ? 'Hide Details <i class="ph ph-caret-up"></i>'
+            : 'View Details <i class="ph ph-caret-down"></i>';
+        });
+      });
+
+      const crRole = document.getElementById('cr-role');
+      const careerApply = document.getElementById('career-apply');
+      document.querySelectorAll('.apply-role-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          const role = btn.getAttribute('data-role');
+          if (crRole && role) {
+            for (let i = 0; i < crRole.options.length; i++) {
+              if (crRole.options[i].text.trim() === role.trim()) {
+                crRole.selectedIndex = i;
+                break;
+              }
+            }
+          }
+          if (careerApply) {
+            careerApply.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      const heroSee = document.getElementById('heroSeeOpenings');
+      if (heroSee) {
+        heroSee.addEventListener('click', function(e) {
+          e.preventDefault();
+          const target = document.getElementById('open-positions');
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      }
+      const heroApply = document.getElementById('heroQuickApply');
+      if (heroApply) {
+        heroApply.addEventListener('click', function(e) {
+          e.preventDefault();
+          if (careerApply) careerApply.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      }
+
+      const careerForm = document.getElementById('careerForm');
+      if (!careerForm) return;
+      careerForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const crName  = document.getElementById('cr-name');
+        const crEmail = document.getElementById('cr-email');
+        const crPhone = document.getElementById('cr-phone');
+        const crLoc   = document.getElementById('cr-location');
+        const crExp   = document.getElementById('cr-exp');
+        const crLink  = document.getElementById('cr-link');
+        const crMsg   = document.getElementById('cr-msg');
+        const crBtn   = document.getElementById('careerSubmitBtn');
+        const crOk    = document.getElementById('careerSuccess');
+        const crErr   = document.getElementById('careerError');
+        let valid = true;
+
+        function check(el, ok) {
+          if (!el) return;
+          el.classList.toggle('error', !ok);
+          if (!ok) valid = false;
+        }
+        check(crName,  crName.value.trim().length > 1);
+        check(crEmail, /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(crEmail.value.trim()));
+        check(crPhone, crPhone.value.trim().length > 5);
+        check(crLoc,   crLoc.value.trim().length > 1);
+        check(crRole,  crRole.value !== '');
+        check(crExp,   crExp.value !== '');
+        check(crMsg,   crMsg.value.trim().length >= 15);
+        if (!valid) return;
+
+        crBtn.disabled = true;
+        crBtn.innerHTML = '<i class="ph ph-spinner" style="animation:spin 1s linear infinite;display:inline-block;"></i> Submitting…';
+        if (crErr) crErr.style.display = 'none';
+
+        const payload = {
+          Applicant_Name: crName.value.trim(),
+          Email: crEmail.value.trim(),
+          Phone_WhatsApp: crPhone.value.trim(),
+          Location: crLoc.value.trim(),
+          Position: crRole.value,
+          Experience_Level: crExp.value,
+          LinkedIn_or_Resume: (crLink && crLink.value.trim()) ? crLink.value.trim() : 'Not provided',
+          Application_Note: crMsg.value.trim(),
+          _subject: 'New Career / Partner Application: ' + crRole.value,
+          _template: 'table'
+        };
+
+        fetch('https://formsubmit.co/ajax/info@vantrixglobal.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        })
+        .then(function(res) {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(function(data) {
+          if (data && data.success === 'false') throw new Error('Submit failed');
+          crBtn.disabled = false;
+          crBtn.innerHTML = 'Submit Application <i class="ph ph-paper-plane-right"></i>';
+          careerForm.reset();
+          [crName, crEmail, crPhone, crLoc, crRole, crExp, crMsg].forEach(function(el) {
+            if (el) el.classList.remove('error');
+          });
+          if (crOk) {
+            crOk.style.display = 'flex';
+            crOk.classList.add('show');
+            setTimeout(function() {
+              crOk.classList.remove('show');
+              crOk.style.display = '';
+            }, 7000);
+          }
+        })
+        .catch(function() {
+          crBtn.disabled = false;
+          crBtn.innerHTML = 'Submit Application <i class="ph ph-paper-plane-right"></i>';
+          if (crErr) crErr.style.display = 'flex';
+        });
+      });
+    })();
 
     /* ─── SERVICE DETAIL MODAL ───────────────────── */
     const SVC_DATA = {
